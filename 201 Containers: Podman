@@ -1,5 +1,5 @@
 # Ventaja sobre Docker: no tiene demonio en background con privilegios de root
-# Desventaja con Docker: requiere crear un user service para activar cada container
+# Desventaja con Docker: requiere crear un user service para activar cada container, o arrancarlo manualmente o con cron
 
 # Asegurarse que estén actualizados repositorios y paquetes:
   sudo apt-get update 
