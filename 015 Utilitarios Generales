@@ -4,7 +4,7 @@
   sudo apt update && sudo apt upgrade -y
 
 # TODO JUNTO:
-# sudo apt install curl wget zip unzip ntfs-3g molly-guard hyperfine duf gdu rsync fd-find ranger mc fzf tree bat tealdeer cpufetch sysbench btop kdiskmark baobab
+# sudo apt install curl wget zip unzip ntfs-3g molly-guard hyperfine duf gdu rsync fd-find  fzf tree bat tealdeer cpufetch sysbench btop kdiskmark baobab
 # sudo apt install procs fastfetch du-dust
 
 # DE UNO EN UNO:
@@ -42,8 +42,7 @@
   sudo apt install fd-find
 
 # Navegadores de archivos:
-  sudo apt install ranger
-  sudo apt install mc
+  bash -c "$(curl -sLo- https://superfile.dev/install.sh)"
 
 # fzf (FuZzy files, buscador de archivos)
   sudo apt install -y fzf
