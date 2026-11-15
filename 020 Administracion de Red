@@ -71,6 +71,7 @@
   sudo systemctl disable NetworkManager
 
 # Desactivar IPv6 si no hace falta IP público:
+# OJO: Si el ISP usa CGNAT, muchas páginas se molestan por tantas conexiones desde el mismo IPv4
   sudo echo "net.ipv6.conf.all.disable_ipv6 = 1" >> /etc/sysctl.conf
   sudo sysctl -p
 
@@ -108,6 +109,25 @@
     sudo systemctl restart networking
   # Verificar que asumió la configuración:
     ip a
+
+# Prioridades de redes:
+# PARA VER LAS PRIORIDADES DE RED:
+   getent ahosts google.com
+# PARA ASIGNAR MAYOR PRIORIDAD AL IPV6:
+   sudo nano /etc/gai.conf
+#  y descomentar la línea y asignarle precedencia mayor a las demás
+   precedence  ::/0          80
+# RESETEAR LA RED:   
+   sudo nmcli general reload
+   sudo systemctl restart NetworkManager
+
+# WINDOWS (anotado aquí por tenerlo a la mano)
+# PARA VER LAS PRIORIDADES DE RED:
+   netsh interface ipv6 show prefixpolicies
+   ::1/128  es el IPv4
+   ::/0     es el IPv6, que debe estar sobre el IPv4 que es compartido CGNAT
+# PARA ASIGNAR MAYOR PRIORIDAD AL IPV6:
+   netsh interface ipv6 set prefixpolicy ::/0 60 1
 
 # Redirigir temporalmente un puerto entrante a otro donde escucha el servicio:
   iptables -t nat -A PREROUTING -d 192.1.1.99 -p tcp --dport 40990 -j REDIRECT --to-port 8006 || true
