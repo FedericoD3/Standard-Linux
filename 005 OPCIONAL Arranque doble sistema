@@ -1,5 +1,5 @@
 # Si es dual-boot pero bootea directo a Windows, 
-#  es que no se instaló grub eb la partición de booteo, reinstalarlo
+#  es que no se instaló grub eb la partición de booteo, reinstalar grub
 # Averiguar cual es la partición EFI:
   sudo fdisk -l
   sudo grub-install /dev/ElQueSeaTipoEFI
