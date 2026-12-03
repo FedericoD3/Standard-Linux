@@ -19,7 +19,6 @@
 # Locale en_US.UTF8 porque no existe en_VE
 # Teclado "American English" (después se cambiará a "US International" para tener Ñ y acentos)
 
-
 # Seleccionar el adaptador de red principal si hay mas de uno
 # Ingresar nombre del equipo (lo más dificil: no usar "Mi PC") y dominio de red local.
 
@@ -29,8 +28,14 @@
 
 # Especificar el primer usuario además de root (desechable, porque tiene que ser en minusculas y a mi me gusta mayusculizar la inicial)
 
+# Seleccionar instalación "Guided - Entire disk" a menos que sea un caso especcial, p.e., que ya haya datos en ese disco.
+# Seleccionar el disco destino (cuidado no instalarlo al mismo USB drive!)
+# Seleccionar todo en la misma partición (después se agregarán otrosdiscos físicos)
+# Está usted seguro? Está usted seguro seguro?
+
 # DES-seleccionar "Debian desktop environment", "Gnome", "KDE", "Lxde", etc.,
-#  para que no instale ninguno con la cantidad de software.
+#  para que no instale ningún GUI con todo su software (¿quien usa grabador de CDs?)
 # Dejar seleccionados "Standard system utilities" y SSH server para poder seguir remoto desde un PC potencialmente más cómodo.
 
-# Continuar la instalacion hasta que ofrezca reiniciar.
+# Continuar la instalacion hasta que ofrezca reiniciar al prompt de consola de texto,
+#  y se puede seguir ahí o desde otro PC potencialmente mas cómodo
