@@ -14,11 +14,20 @@
       agregar "ipv6.ipv6_disable=1" despues del "quiet " al final de las opciones de arranque
       y presionar Ctrl+X para continuar el arranque.
 
+# Seleccionar idioma (yo prefiero Inglés, mas stndard y mejor soporte a mensajes de error)
+# País Otro > South America > Venezuela
+# Locale en_US.UTF8 porque no existe en_VE
+# Teclado "American English" (después se cambiará a "US International" para tener Ñ y acentos)
+
+
+# Seleccionar el adaptador de red principal si hay mas de uno
+# Ingresar nombre del equipo (lo más dificil: no usar "Mi PC") y dominio de red local.
+
 # Si NO se especifica password para root, desactivará el usuario root y el primer usuario podrá hacer sudo
 # Si SI se especifica password para root,  activará   el usuario root y el primer usuario no podrá hacer sudo (pero si su -)
 #  (yo prefiero tener acceso al usuario root)
 
-# Especificar el primer usuario además de root (desechable, porque tiene que ser en minusculas)
+# Especificar el primer usuario además de root (desechable, porque tiene que ser en minusculas y a mi me gusta mayusculizar la inicial)
 
 # DES-seleccionar "Debian desktop environment", "Gnome", "KDE", "Lxde", etc.,
 #  para que no instale ninguno con la cantidad de software.
