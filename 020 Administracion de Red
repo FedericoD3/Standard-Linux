@@ -54,16 +54,17 @@
 # Utilities para ayudar diagnosticos
   sudo apt install dnsutils
   sudo apt install dnstracer
-  sudo apt install nmap
+  sudo apt install nmap               # Scanner de red
+  sudo apt install zenmap             # Interfaz gráfica para nmap
   sudo apt install net-tools
   sudo apt install gvfs-backends      # Para que el administrador de archivos pueda ver la red
   # o
   sudo nala install dnsutils
   sudo nala install dnstracer
-  sudo nala install nmap
+  sudo nala install nmap              # Scanner de red
+  sudo nala install zenmap            # Interfaz gráfica para nmap
   sudo nala install net-tools
-  sudo nala install gvfs-backends     # Para que un posible administrador gráfico de archivos pueda ver la red
-
+  sudo nala install gvfs-backends     # Para que el administrador de archivos pueda ver la red
 
 # SI PREFIERES MANUAL CON IFCONFIG (p.e. para servidores que casi nunca cambian de IP):
 # Desactivar NetworkManager, si no se quiere usar herramientras automatizadas / GUI de configuración:
