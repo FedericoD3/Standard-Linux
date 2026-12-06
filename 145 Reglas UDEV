@@ -4,3 +4,17 @@
 # Determinar la identificación del dispositivo,
 #  p.e. una webcam en /dev/video0 o un convertidor USB-serial en /dev/ttyUSB0
    udevadm info -a -n /dev/video0 | grep -E "idVendor|idProduct|serial|manufacturer|product"
+
+# Y crear el archivo de configuración con parámetros únicos para hacer deterministico ese dispositivo:
+  sudo nano /etc/udev/rules.d/90-dispositivo-mio.rules
+  # Con un contenido parecido a este, pero con los parámetros encontrados previamente
+    # USB-Serial adapter → /dev/ttyMyDevice
+    SUBSYSTEM=="tty", \
+      ATTRS{idVendor}=="067b", \
+      ATTRS{idProduct}=="2303", \
+      ATTRS{serial}=="ABCD1234", \
+      SYMLINK+="ttyMyDevice"
+
+# Recargar las reglas y ejecutarlas (o reiniciar):
+  sudo udevadm control --reload-rules
+  sudo udevadm trigger
