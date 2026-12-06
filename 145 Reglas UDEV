@@ -1,0 +1,6 @@
+# Para que un dispositivo siempre aparezca en el mismo nodo debajo de /dev aunque se cambie de puerto:
+#  https://medium.com/@dynamicy/stop-trusting-dev-ttyusb0-using-udev-rules-for-stable-device-naming-on-linux-adc878f19ee9
+
+# Determinar la identificación del dispositivo,
+#  p.e. una webcam en /dev/video0 o un convertidor USB-serial en /dev/ttyUSB0
+   udevadm info -a -n /dev/video0 | grep -E "idVendor|idProduct|serial|manufacturer|product"
