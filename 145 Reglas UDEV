@@ -8,7 +8,7 @@
 # Y crear el archivo de configuración con parámetros únicos para hacer deterministico ese dispositivo:
   sudo nano /etc/udev/rules.d/90-dispositivo-mio.rules
   # Con un contenido parecido a este, pero con los parámetros encontrados previamente
-    # USB-Serial adapter → /dev/ttyMyDevice
+    # USB-Serial adapter → /dev/ttyMiDispositivo
     SUBSYSTEM=="tty", \
       ATTRS{idVendor}=="067b", \
       ATTRS{idProduct}=="2303", \
@@ -18,3 +18,6 @@
 # Recargar las reglas y ejecutarlas (o reiniciar):
   sudo udevadm control --reload-rules
   sudo udevadm trigger
+
+# Después de eso se tendrá el nodo nativo del kernel /dev/ttyUSB0 (o donde lo ponga)
+# Y el nodo personalizado /dev/ttyMiDispositivo
