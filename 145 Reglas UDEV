@@ -4,6 +4,12 @@
 # Determinar la identificación del dispositivo,
 #  p.e. una webcam en /dev/video0 o un convertidor USB-serial en /dev/ttyUSB0
    udevadm info -a -n /dev/video0 | grep -E "idVendor|idProduct|serial|manufacturer|product"
+   # NOTA: una webcam tambien puede identificarse con
+     v4l2-ctl --list-devices
+     # y también ver/asignar sus parámetros configurables con
+       v4l2-ctl --device /dev/video0 --list-ctrls
+       y
+       v4l2-ctl --device /dev/video0 --set-ctrl brightness=160
 
 # Y crear el archivo de configuración con parámetros únicos para hacer deterministico ese dispositivo:
   sudo nano /etc/udev/rules.d/90-dispositivo-mio.rules
