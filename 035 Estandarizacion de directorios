@@ -27,9 +27,7 @@
 #   Recargar la configuración:
     sudo systemctl daemon-reload
 #   Y ejecutar el montaje:
-    sudo mount -a
-
-
+    sudo mount -a 
 #  GRAFICAMENTE, con la utility "Disks" instalada con los utilitarios para interfaz gráfica
 
 # Y darle acceso a todo:
