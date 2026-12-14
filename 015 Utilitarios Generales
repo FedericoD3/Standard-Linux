@@ -41,7 +41,7 @@
 # Listador de archivos por nombre, mas sencillo / menos versátil que find:
   sudo apt install fd-find
 
-# Navegadores de archivos:
+# Navegador de archivos Superfile:
   bash -c "$(curl -sLo- https://superfile.dev/install.sh)"
 
 # fzf (FuZzy files, buscador de archivos)
