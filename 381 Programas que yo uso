@@ -39,9 +39,9 @@
     #  Por seguridad se puede definir que solo tenga acceso a una base de datos de claves diferente de la principal
   
 # Proton authenticator https://proton.me/authenticator
-  wget https://proton.me/download/authenticator/linux/ProtonAuthenticator_1.1.5_amd64.deb -O PA.deb
-  sudo apt install ./PA.deb
-  rm ./PA.deb
+  wget https://proton.me/download/authenticator/linux/ProtonAuthenticator.deb 
+  sudo apt install $(pwd)/PA.deb
+  rm $(pwd)/PA.deb
 
 # NotepadNext # Via el catálogo "Discover"
   sudo apt install mousepad
